@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bumi Ariloka — Glamping Sentul</title>
+  <meta name="description" content="Glamping eksklusif di Sentul, Bogor — pengalaman alam mewah hanya sejam dari Jakarta.">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@100;300;400&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor">
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+  </div>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-text" id="loaderText">BUMI ARILOKA</div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar" id="loaderBar"></div>
+    </div>
+    <div class="loader-sub" id="loaderSub">Glamping · Sentul · Jawa Barat</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="nav">
+    <a href="#" class="nav-logo" id="navLogo">Bumi Ariloka</a>
+    <ul class="nav-links" id="navLinks"></ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge" id="heroBadge"></div>
+      <h1 class="hero-title" id="heroTitle"></h1>
+      <p class="hero-sub" id="heroSubtitle"></p>
+      <a href="#intro" class="hero-cta" id="heroCta"></a>
+    </div>
+    <div class="hero-scroll" id="heroScroll">
+      <span id="heroScrollText"></span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+  <!-- Intro Section -->
+  <section id="intro">
+    <div class="intro-left">
+      <div class="intro-img-wrap" id="introImgWrap">
+        <img id="introImg" src="" alt="Glamping Bumi Ariloka" />
+        <div class="intro-img-accent"></div>
+        <div class="intro-img-num">01</div>
+      </div>
+    </div>
+    <div class="intro-right">
+      <div class="section-label" id="introLabel"></div>
+      <h2 class="intro-title" id="introTitle"></h2>
+      <div class="intro-body-container" id="introBody"></div>
+      <div class="intro-stats" id="introStats"></div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features">
+    <div class="features-header">
+      <div>
+        <div class="section-label" id="featuresLabel"></div>
+        <h2 class="features-title" id="featuresTitle"></h2>
+      </div>
+      <a href="#booking" class="features-link" id="featuresCta"></a>
+    </div>
+    <div class="features-grid" id="featuresGrid"></div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <div class="gallery-header">
+      <div class="section-label" id="galleryLabel"></div>
+      <h2 class="gallery-title" id="galleryTitle"></h2>
+    </div>
+    <div class="gallery-track-wrap">
+      <div class="gallery-track" id="galleryTrack"></div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <canvas id="exp-canvas"></canvas>
+    <div class="exp-inner">
+      <div class="section-label" id="experienceLabel"></div>
+      <h2 class="exp-title" id="experienceTitle"></h2>
+      <p class="exp-body" id="experienceBody"></p>
+      <div class="exp-activities" id="experienceActivities"></div>
+    </div>
+  </section>
+
+  <!-- Location Section -->
+  <section id="location">
+    <div class="loc-left">
+      <div class="loc-map" id="locMap">
+        <canvas id="map-canvas"></canvas>
+        <div class="loc-map-overlay">
+          <div class="loc-pin"></div>
+        </div>
+      </div>
+    </div>
+    <div class="loc-right">
+      <div class="section-label" id="locationLabel"></div>
+      <h2 class="loc-title" id="locationTitle"></h2>
+      <p class="loc-body" id="locationBody"></p>
+      <div class="loc-info" id="locationInfo"></div>
+    </div>
+  </section>
+
+  <!-- Booking CTA -->
+  <section id="booking">
+    <canvas id="booking-canvas"></canvas>
+    <div class="booking-inner">
+      <div class="booking-label" id="bookingLabel"></div>
+      <h2 class="booking-title" id="bookingTitle"></h2>
+      <a href="#" class="booking-btn" id="bookingBtn" target="_blank">
+        <span id="bookingBtnText"></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top" id="footerTop"></div>
+    <div class="footer-bottom">
+      <div class="footer-copy" id="footerCopy"></div>
+      <div class="footer-copy" id="footerTagline"></div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/cms-renderer.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/loader.js"></script>
+  <script src="js/three-scenes.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/map-canvas.js"></script>
+</body>
+</html>

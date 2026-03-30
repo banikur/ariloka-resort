@@ -1,0 +1,219 @@
+{
+  "site": {
+    "title": "Bumi Ariloka — Glamping Sentul",
+    "language": "id",
+    "baseUrl": "https://bumiariloka.id"
+  },
+  "navigation": {
+    "logo": "Bumi Ariloka",
+    "links": [
+      { "label": "Tentang", "href": "#intro" },
+      { "label": "Fasilitas", "href": "#features" },
+      { "label": "Galeri", "href": "#gallery" },
+      { "label": "Aktivitas", "href": "#experience" },
+      { "label": "Lokasi", "href": "#location" },
+      { "label": "Reservasi", "href": "#booking" }
+    ]
+  },
+  "hero": {
+    "badge": "Glamping Eksklusif · Sentul · Bogor",
+    "title": {
+      "line1": "Destinasi",
+      "line2": "Terbaik Untuk",
+      "line2Italic": true,
+      "line3": "Petualangan"
+    },
+    "subtitle": "Keindahan alam Sentul bertemu kemewahan glamping — hanya 1 jam dari Jakarta",
+    "ctaText": "Jelajahi Sekarang",
+    "scrollText": "Scroll"
+  },
+  "marquee": {
+    "items": [
+      "Glamping Mewah",
+      "Turangga ATV",
+      "Jeep Adventure",
+      "Pemandangan Hutan",
+      "Udara Segar Sentul",
+      "1 Jam dari Jakarta"
+    ]
+  },
+  "intro": {
+    "label": "Tentang Kami",
+    "title": "Glamping Eksklusif di Alam Sentul",
+    "titleItalic": "Eksklusif",
+    "image": "https://bumiariloka.id/wp-content/uploads/2025/11/079A6268-1024x683.jpg",
+    "body": [
+      "Selamat datang di Bumi Ariloka yang memukau — di mana keindahan alam dan kenyamanan bertemu dalam harmoni sempurna. Terletak hanya beberapa jam dari Jakarta, Sentul menawarkan lingkungan alam yang menakjubkan dengan udara segar dan pemandangan yang menenangkan.",
+      "Setiap tenda dirancang dengan tempat tidur nyaman, perabotan elegan, dan dekorasi menawan — memastikan kenyamanan dan privasi sempurna untuk Anda."
+    ],
+    "stats": [
+      { "number": 2, "label": "Jam dari Jakarta" },
+      { "number": 8, "label": "Unit Glamping" },
+      { "number": 100, "label": "% Kepuasan Tamu" }
+    ]
+  },
+  "features": {
+    "label": "Fasilitas Premium",
+    "title": "Kenyamanan Mewah di Alam Terbuka",
+    "titleItalic": "Mewah",
+    "ctaText": "Lihat Paket",
+    "items": [
+      {
+        "number": "01",
+        "title": "Tenda Mewah",
+        "description": "Dilengkapi tempat tidur nyaman, perabotan elegan, dan dekorasi menawan untuk privasi dan kenyamanan maksimal.",
+        "icon": "tent"
+      },
+      {
+        "number": "02",
+        "title": "Pemandangan Alam",
+        "description": "Nikmati keindahan hutan hijau Sentul dan udara segar yang menyegarkan — jauh dari hiruk-pikuk kota.",
+        "icon": "sun"
+      },
+      {
+        "number": "03",
+        "title": "Kamar Mandi Pribadi",
+        "description": "Fasilitas modern dengan kamar mandi pribadi air panas, area lounge nyaman, dan ruang makan terbuka.",
+        "icon": "water"
+      },
+      {
+        "number": "04",
+        "title": "Aktivitas Outdoor",
+        "description": "Berbagai pilihan aktivitas petualangan untuk semua anggota keluarga — ATV, Jeep, dan masih banyak lagi.",
+        "icon": "mountain"
+      }
+    ]
+  },
+  "gallery": {
+    "label": "Galeri",
+    "title": "Momen Tak Terlupakan",
+    "titleItalic": "Tak Terlupakan",
+    "items": [
+      {
+        "image": "https://bumiariloka.id/wp-content/uploads/2025/11/079A6172-scaled.jpg",
+        "label": "Glamping View"
+      },
+      {
+        "image": "https://bumiariloka.id/wp-content/uploads/2025/11/079A6273-1-scaled.jpg",
+        "label": "Tenda Mewah"
+      },
+      {
+        "image": "https://bumiariloka.id/wp-content/uploads/2025/11/079A6612-scaled.jpg",
+        "label": "Alam Sentul"
+      },
+      {
+        "image": "https://bumiariloka.id/wp-content/uploads/2025/11/079A6498-scaled.jpg",
+        "label": "Sunrise View"
+      },
+      {
+        "image": "https://bumiariloka.id/wp-content/uploads/2024/06/079A9011-1.jpg",
+        "label": "ATV Adventure"
+      },
+      {
+        "image": "https://bumiariloka.id/wp-content/uploads/2024/06/079A8829-1.jpg",
+        "label": "Jeep Track"
+      }
+    ]
+  },
+  "experience": {
+    "label": "Aktivitas",
+    "title": "Rasakan Petualangan Sesungguhnya",
+    "titleItalic": "Petualangan",
+    "description": "Dari ketenangan glamping hingga deburan adrenalin ATV offroad — Bumi Ariloka menawarkan pengalaman lengkap untuk semua selera.",
+    "activities": [
+      {
+        "number": "01",
+        "name": "Glamping Eksklusif",
+        "description": "Nikmati menginap di tenda mewah dengan fasilitas lengkap dan pemandangan hutan Sentul yang memukau.",
+        "image": "https://bumiariloka.id/wp-content/uploads/2025/11/079A6268-1024x683.jpg",
+        "features": ["Tenda mewah king size", "Kamar mandi pribadi", "Pemandangan hutan", "Area lounge privat"]
+      },
+      {
+        "number": "02",
+        "name": "Turangga ATV Offroad",
+        "description": "Petualangan seru menaiki ATV melintasi medan offroad dengan pemandangan alam Sentul yang menantang.",
+        "image": "https://bumiariloka.id/wp-content/uploads/2024/06/079A9011-1.jpg",
+        "features": ["Track 5.5 KM", "Durasi 90 menit", "Pemandian air panas", "Dokumentasi foto/video"]
+      },
+      {
+        "number": "03",
+        "name": "Jeep Adventure",
+        "description": "Kelilingi keindahan alam Sentul dengan Jeep terbuka melewati jalur ekstrem dan pemandangan spektakuler.",
+        "image": "https://bumiariloka.id/wp-content/uploads/2024/06/079A8829-1.jpg",
+        "features": ["Rute ekstrem", "Durasi 60 menit", "Spot foto instagramable", "Pemandu berpengalaman"]
+      },
+      {
+        "number": "04",
+        "name": "Stargazing Malam",
+        "description": "Nikmati keindahan malam bertabur bintang dengan suasana tenang dan udara segar khas pegunungan.",
+        "image": "https://bumiariloka.id/wp-content/uploads/2025/11/079A6498-scaled.jpg",
+        "features": ["Area khusus stargazing", "Teleskop tersedia", "Api unggun", "Snack & minuman hangat"]
+      }
+    ]
+  },
+  "location": {
+    "label": "Lokasi",
+    "title": "Mudah Dijangkau dari Jakarta",
+    "titleItalic": "Dijangkau",
+    "description": "Terletak di Sentul, Kabupaten Bogor, Jawa Barat — hanya 1 jam perjalanan dari pusat kota Jakarta melalui Tol Jagorawi.",
+    "address": "Jl. Kp. Pasir, RT.02/RW.01, Hambalang, Citeureup, Kabupaten Bogor, Jawa Barat 16810",
+    "phone": "0812 999 28 998",
+    "instagram": "@bumi.ariloka · @turangga.sentul.atv"
+  },
+  "booking": {
+    "label": "Siap Berpetualang?",
+    "title": "Pesan Sekarang & Rasakan",
+    "titleItalic": "Sekarang",
+    "buttonText": "Hubungi Via WhatsApp",
+    "whatsappNumber": "6281299928998",
+    "whatsappMessage": "I'm inquiring from website"
+  },
+  "footer": {
+    "brandName": "Bumi Ariloka",
+    "brandDescription": "Glamping eksklusif di Sentul, Bogor — pengalaman alam mewah hanya sejam dari Jakarta.",
+    "navigation": {
+      "title": "Navigasi",
+      "links": [
+        { "label": "Tentang", "href": "#intro" },
+        { "label": "Fasilitas", "href": "#features" },
+        { "label": "Galeri", "href": "#gallery" },
+        { "label": "Aktivitas", "href": "#experience" }
+      ]
+    },
+    "services": {
+      "title": "Layanan",
+      "links": [
+        { "label": "Glamping", "href": "#" },
+        { "label": "Turangga ATV", "href": "#" },
+        { "label": "Jeep Adventure", "href": "#" },
+        { "label": "Group Booking", "href": "#" }
+      ]
+    },
+    "contact": {
+      "title": "Kontak",
+      "links": [
+        { "label": "0812 999 28 998", "href": "tel:+6281299928998" },
+        { "label": "@bumi.ariloka", "href": "https://instagram.com/bumi.ariloka" },
+        { "label": "Sentul, Bogor", "href": "#" }
+      ]
+    },
+    "copyright": "© 2025 PT Wisata Bhumi Ariloka. All rights reserved.",
+    "tagline": "Tempat Wisata Terbaik di Sentul"
+  },
+  "theme": {
+    "colors": {
+      "cream": "#f5f0e8",
+      "forest": "#2a3d2e",
+      "moss": "#4a6741",
+      "gold": "#c9a84c",
+      "earth": "#7a5c3a",
+      "mist": "#e8ede5",
+      "dark": "#1a1f1a",
+      "fog": "rgba(245,240,232,0.06)"
+    },
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "body": "Josefin Sans"
+    }
+  }
+}
